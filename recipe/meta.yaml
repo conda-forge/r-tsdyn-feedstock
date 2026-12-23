@@ -3,7 +3,7 @@
 
 package:
   name: r-tsdyn
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 66141f177f4633b22532b2a0998a2ae644cfa2d62988cc41461f4f8df0d0d62a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
